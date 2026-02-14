@@ -36,6 +36,6 @@
     }
   },
   "replace": {
-    "jord-jd/laravel-addresses": "self.version"
+    "divineomega/laravel-addresses": "self.version"
   }
 }
