@@ -27,7 +27,7 @@ composer require jord-jd/laravel-addresses
 Run the following Artisan command to publish the configuration file.
 
 ```bash
-php artisan vendor:publish --provider="DivineOmega\LaravelAddresses\ServiceProvider" --force
+php artisan vendor:publish --provider="JordJD\LaravelAddresses\ServiceProvider" --force
 ```
 
 This will create the default configuration file at `config/addresses.php`.
@@ -55,7 +55,7 @@ For example, you could give the default `User` model address, as shown below.
 
 namespace App;
 
-use DivineOmega\LaravelAddresses\Traits\HasAddresses;
+use JordJD\LaravelAddresses\Traits\HasAddresses;
 use Illuminate\Notifications\Notifiable;
 use Illuminate\Foundation\Auth\User as Authenticatable;
 
@@ -145,7 +145,7 @@ $address = $user->addresses()->first();
 
 try {
     $address->validate();
-} catch (\DivineOmega\LaravelAddresses\Exceptions\InvalidUKPostcodeException $e) {
+} catch (\JordJD\LaravelAddresses\Exceptions\InvalidUKPostcodeException $e) {
     return back()->withErrors(['Invalid UK postcode.']);
 }
 ```
@@ -166,9 +166,9 @@ By default the direct distance is calculated (as the crow flies). If you want, y
 specify a different type of distance calculation, such as driving distance.
 
 ```php
-use \DivineOmega\LaravelAddresses\DistanceStrategies\Driving;
-use \DivineOmega\LaravelAddresses\DistanceStrategies\Walking;
-use \DivineOmega\LaravelAddresses\DistanceStrategies\Cycling;
+use \JordJD\LaravelAddresses\DistanceStrategies\Driving;
+use \JordJD\LaravelAddresses\DistanceStrategies\Walking;
+use \JordJD\LaravelAddresses\DistanceStrategies\Cycling;
 
 $drivingDistanceKm = $address1->distanceTo($address2, Driving::class);
 $walkingDistanceKm = $address1->distanceTo($address2, Walking::class);

@@ -1,8 +1,8 @@
 <?php
 
-namespace DivineOmega\LaravelAddresses\Traits;
+namespace JordJD\LaravelAddresses\Traits;
 
-use DivineOmega\LaravelAddresses\Models\Address;
+use JordJD\LaravelAddresses\Models\Address;
 
 trait HasAddress
 {

@@ -1,11 +1,11 @@
 <?php
 
 
-namespace DivineOmega\LaravelAddresses\Helpers;
+namespace JordJD\LaravelAddresses\Helpers;
 
 
-use DivineOmega\Countries\Countries;
-use DivineOmega\Countries\Country;
+use JordJD\Countries\Countries;
+use JordJD\Countries\Country;
 
 abstract class CountryHelper
 {

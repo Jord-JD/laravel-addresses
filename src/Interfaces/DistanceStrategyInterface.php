@@ -1,8 +1,8 @@
 <?php
 
-namespace DivineOmega\LaravelAddresses\Interfaces;
+namespace JordJD\LaravelAddresses\Interfaces;
 
-use DivineOmega\LaravelAddresses\Objects\Location;
+use JordJD\LaravelAddresses\Objects\Location;
 
 interface DistanceStrategyInterface
 {

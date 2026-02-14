@@ -1,8 +1,8 @@
 <?php
 
-namespace DivineOmega\LaravelAddresses\Observers;
+namespace JordJD\LaravelAddresses\Observers;
 
-use DivineOmega\LaravelAddresses\Models\Address;
+use JordJD\LaravelAddresses\Models\Address;
 
 class AddressObserver
 {

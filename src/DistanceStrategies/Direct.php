@@ -1,13 +1,13 @@
 <?php
 
-namespace DivineOmega\LaravelAddresses\DistanceStrategies;
+namespace JordJD\LaravelAddresses\DistanceStrategies;
 
-use DivineOmega\Distance\Distance;
-use DivineOmega\Distance\Point;
-use DivineOmega\Distance\Types\Haversine;
-use DivineOmega\LaravelAddresses\Interfaces\DistanceStrategyInterface;
-use DivineOmega\LaravelAddresses\Models\Address;
-use DivineOmega\LaravelAddresses\Objects\Location;
+use JordJD\Distance\Distance;
+use JordJD\Distance\Point;
+use JordJD\Distance\Types\Haversine;
+use JordJD\LaravelAddresses\Interfaces\DistanceStrategyInterface;
+use JordJD\LaravelAddresses\Models\Address;
+use JordJD\LaravelAddresses\Objects\Location;
 
 class Direct implements DistanceStrategyInterface
 {

@@ -1,6 +1,6 @@
 <?php
 
-namespace DivineOmega\LaravelAddresses\Exceptions;
+namespace JordJD\LaravelAddresses\Exceptions;
 
 use Exception;
 

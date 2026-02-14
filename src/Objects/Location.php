@@ -1,10 +1,10 @@
 <?php
 
-namespace DivineOmega\LaravelAddresses\Objects;
+namespace JordJD\LaravelAddresses\Objects;
 
 use Exception;
-use DivineOmega\Distance\Point;
-use DivineOmega\LaravelAddresses\Models\Address;
+use JordJD\Distance\Point;
+use JordJD\LaravelAddresses\Models\Address;
 
 class Location
 {

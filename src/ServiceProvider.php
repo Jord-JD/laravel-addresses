@@ -1,9 +1,9 @@
 <?php
 
-namespace DivineOmega\LaravelAddresses;
+namespace JordJD\LaravelAddresses;
 
-use DivineOmega\LaravelAddresses\Models\Address;
-use DivineOmega\LaravelAddresses\Observers\AddressObserver;
+use JordJD\LaravelAddresses\Models\Address;
+use JordJD\LaravelAddresses\Observers\AddressObserver;
 use Illuminate\Support\ServiceProvider as BaseServiceProvider;
 
 class ServiceProvider extends BaseServiceProvider

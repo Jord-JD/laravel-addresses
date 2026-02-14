@@ -1,17 +1,17 @@
 <?php
 
-namespace DivineOmega\LaravelAddresses\Models;
+namespace JordJD\LaravelAddresses\Models;
 
-use DivineOmega\Countries\Countries;
-use DivineOmega\Countries\Country;
-use DivineOmega\LaravelAddresses\DistanceStrategies\Direct;
-use DivineOmega\LaravelAddresses\Exceptions\InvalidCountryException;
-use DivineOmega\LaravelAddresses\Exceptions\InvalidUKPostcodeException;
-use DivineOmega\LaravelAddresses\Helpers\CountryHelper;
-use DivineOmega\LaravelAddresses\Helpers\GoogleMaps;
-use DivineOmega\LaravelAddresses\Interfaces\DistanceStrategyInterface;
-use DivineOmega\LaravelAddresses\Objects\Location;
-use DivineOmega\Postcodes\Utils\Validator;
+use JordJD\Countries\Countries;
+use JordJD\Countries\Country;
+use JordJD\LaravelAddresses\DistanceStrategies\Direct;
+use JordJD\LaravelAddresses\Exceptions\InvalidCountryException;
+use JordJD\LaravelAddresses\Exceptions\InvalidUKPostcodeException;
+use JordJD\LaravelAddresses\Helpers\CountryHelper;
+use JordJD\LaravelAddresses\Helpers\GoogleMaps;
+use JordJD\LaravelAddresses\Interfaces\DistanceStrategyInterface;
+use JordJD\LaravelAddresses\Objects\Location;
+use JordJD\Postcodes\Utils\Validator;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\MorphTo;
 
