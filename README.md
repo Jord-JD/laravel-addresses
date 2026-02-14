@@ -19,7 +19,7 @@ This package supports Laravel versions 5.6 through 10.
 To install Laravel Addresses, just run the following Composer command.
 
 ```bash
-composer require divineomega/laravel-addresses
+composer require jord-jd/laravel-addresses
 ```
 
 ## Configuration
