@@ -2,12 +2,12 @@
 
 namespace JordJD\LaravelAddresses\Traits;
 
-use JordJD\LaravelAddresses\Models\Address;
+use JordJD\LaravelAddresses\Support\AddressModel;
 
 trait HasAddresses
 {
     public function addresses()
     {
-        return $this->morphMany(Address::class, 'addressable');
+        return $this->morphMany(AddressModel::className(), 'addressable');
     }
 }

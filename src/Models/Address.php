@@ -73,11 +73,17 @@ class Address extends Model
 
     public function validate(): void
     {
-        if (config('addresses.validation.country-code') && !$this->country) {
+        $country = $this->country;
+
+        if (config('addresses.validation.country-code') && !$country) {
             throw new InvalidCountryException();
         }
 
-        switch ($this->country->isoCodeAlpha3) {
+        if (!$country) {
+            return;
+        }
+
+        switch ($country->isoCodeAlpha3) {
             case 'GBR':
                 if (config('addresses.validation.uk-postcode') && !Validator::validatePostcode($this->postcode)) {
                     throw new InvalidUKPostcodeException();
