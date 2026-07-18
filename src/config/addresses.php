@@ -1,6 +1,7 @@
 <?php
 
 return [
+    'model' => \JordJD\LaravelAddresses\Models\Address::class,
     'validation' => [
         'uk-postcode' => true,
         'country-code' => true,
@@ -11,5 +12,5 @@ return [
             'api-key' => env('GEOCODING_GOOGLE_MAPS_API_KEY'),
         ],
         'strict' => false,
-    ]
+    ],
 ];

@@ -2,8 +2,8 @@
 
 namespace JordJD\LaravelAddresses;
 
-use JordJD\LaravelAddresses\Models\Address;
 use JordJD\LaravelAddresses\Observers\AddressObserver;
+use JordJD\LaravelAddresses\Support\AddressModel;
 use Illuminate\Support\ServiceProvider as BaseServiceProvider;
 
 class ServiceProvider extends BaseServiceProvider
@@ -20,6 +20,7 @@ class ServiceProvider extends BaseServiceProvider
 
         $this->loadMigrationsFrom(__DIR__.'/database/migrations');
 
-        Address::observe(AddressObserver::class);
+        $addressModel = AddressModel::className();
+        $addressModel::observe(AddressObserver::class);
     }
 }
